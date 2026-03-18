@@ -1,0 +1,47 @@
+{
+  "case": "large_deflection",
+  "timestamp": "2026-03-18T12:13:13.721802",
+  "runtime_env": {
+    "python_version": "3.14.3",
+    "platform": "Windows",
+    "platform_release": "11",
+    "machine": "AMD64",
+    "cpu_count": 12,
+    "memory_total_gb": 31.82,
+    "memory_available_gb": 18.8,
+    "numpy_version": "2.4.2",
+    "scipy_version": "1.17.1",
+    "numba_version": "0.64.0",
+    "numba_enabled": true
+  },
+  "input": {
+    "load_fraction": 1.0,
+    "n_steps": 8,
+    "L_m": 1.0,
+    "H_m": 0.05,
+    "t_m": 0.01,
+    "E_Pa": 200000000000.0,
+    "nu": 0.3,
+    "P_N": 62500.000000000015,
+    "P_ref_N": 62500.000000000015
+  },
+  "linear_solution": {
+    "delta_tip_m": 1.0,
+    "delta_tip_mm": 1000.0
+  },
+  "nonlinear_result": {
+    "converged": true,
+    "max_displacement_m": 0.5465420252139515,
+    "max_displacement_mm": 546.5420252139514,
+    "max_von_mises_mpa": 8187.149849674959,
+    "stiffening_pct": 45.34579747860485,
+    "rollback_count": 0,
+    "internal_energy": 13540.549860437213,
+    "external_work": 13540.549860437206,
+    "energy_balance_error": 5.551115123125783e-16
+  },
+  "benchmark_status": "demo_only",
+  "warnings": [
+    "Stress far exceeds elastic range; this case is demo-only and cannot be used as a validated benchmark."
+  ]
+}

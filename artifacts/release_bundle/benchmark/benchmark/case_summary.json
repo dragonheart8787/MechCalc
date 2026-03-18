@@ -1,0 +1,55 @@
+{
+  "case": "large_deflection",
+  "report_version": "2026-03-18-energy-fix-v2",
+  "energy_method": "incremental_internal_work",
+  "classification_rule": "stress + energy",
+  "timestamp": "2026-03-18T12:27:16.086609",
+  "runtime_env": {
+    "python_version": "3.14.3",
+    "platform": "Windows",
+    "platform_release": "11",
+    "machine": "AMD64",
+    "cpu_count": 12,
+    "memory_total_gb": 31.82,
+    "memory_available_gb": 18.1,
+    "numpy_version": "2.4.2",
+    "scipy_version": "1.17.1",
+    "numba_version": "0.64.0",
+    "numba_enabled": true
+  },
+  "input": {
+    "load_fraction": 0.02,
+    "n_steps": 8,
+    "L_m": 1.0,
+    "H_m": 0.05,
+    "t_m": 0.01,
+    "E_Pa": 200000000000.0,
+    "nu": 0.3,
+    "P_N": 1250.0000000000002,
+    "P_ref_N": 62500.000000000015
+  },
+  "linear_solution": {
+    "delta_tip_m": 0.02,
+    "delta_tip_mm": 20.0
+  },
+  "nonlinear_result": {
+    "converged": true,
+    "max_displacement_m": 0.014374071502672392,
+    "max_displacement_mm": 14.374071502672392,
+    "max_von_mises_mpa": 199.87559865141506,
+    "stiffening_pct": 28.12964248663804,
+    "rollback_count": 0,
+    "internal_energy": 8.975449002682073,
+    "external_work": 8.975449002682101,
+    "energy_balance_error": 3.1086244689504383e-15
+  },
+  "benchmark_status": "pass",
+  "warnings": [],
+  "validity": {
+    "trust_level": "validated",
+    "status_reason": "ok",
+    "classification_basis": "stress + energy",
+    "stress_ratio": 0.7995023946056602,
+    "energy_balance_error": 3.1086244689504383e-15
+  }
+}

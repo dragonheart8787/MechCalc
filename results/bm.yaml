@@ -1,0 +1,25 @@
+benchmark_matrix:
+- element_type: TRI3
+  error: 0.0
+  limit_note: L2<1e-10
+  name: Patch TRI3
+  passed: true
+  physics_type: linear
+  theory_value: 0.0
+  trust_level: validated
+- element_type: QUAD4
+  error: 0.0
+  limit_note: L2<1e-10
+  name: Patch QUAD4
+  passed: true
+  physics_type: linear
+  theory_value: 0.0
+  trust_level: validated
+- element_type: QUAD4
+  error: 0.08970783971777099
+  limit_note: err<10%
+  name: 懸臂樑端載
+  passed: true
+  physics_type: linear
+  theory_value: 0.0019999999999999996
+  trust_level: validated

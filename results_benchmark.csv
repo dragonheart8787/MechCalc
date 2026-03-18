@@ -1,0 +1,4 @@
+name,theory,element_type,error,passed,physics_type,trust_level,limit_note
+Patch TRI3,0.0,TRI3,0.0,True,linear,validated,L2<1e-10
+Patch QUAD4,0.0,QUAD4,0.0,True,linear,validated,L2<1e-10
+懸臂樑端載,0.0019999999999999996,QUAD4,0.08970783971777099,True,linear,validated,err<10%

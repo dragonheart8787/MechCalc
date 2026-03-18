@@ -1,0 +1,15 @@
+# MechCalc 設定檔範例
+# 複製為 mechcalc.yaml 並依需求修改
+
+# 路徑
+# report_output_dir: reports/outputs
+
+# CAE 選項
+use_fast_assembly: true
+check_mesh_quality_before_solve: true
+linear_solver: auto
+validate_results: true
+
+# 輸出
+# decimal_places: 4
+# plot_dpi: 150

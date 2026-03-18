@@ -1,0 +1,241 @@
+{
+  "report_version": "2026-03-18-energy-fix-v2",
+  "generated_at": "2026-03-18T14:08:01.609526",
+  "commit_id": "",
+  "trust_gate_passed": true,
+  "benchmarks": [
+    {
+      "case_name": "Patch TRI3+QUAD4",
+      "name": "Patch TRI3+QUAD4",
+      "category": "static",
+      "analysis_type": "static",
+      "trust_level": "validated",
+      "benchmark_status": "pass",
+      "status_reason": "benchmark passed",
+      "report_version": "2026-03-18-energy-fix-v2",
+      "report_path": null,
+      "evidence_files": [],
+      "key_metrics": {
+        "error_pct": 0.0
+      },
+      "status": "PASS",
+      "load_fraction": null
+    },
+    {
+      "case_name": "懸臂樑端載",
+      "name": "懸臂樑端載",
+      "category": "static",
+      "analysis_type": "static",
+      "trust_level": "validated",
+      "benchmark_status": "pass",
+      "status_reason": "benchmark passed",
+      "report_version": "2026-03-18-energy-fix-v2",
+      "report_path": null,
+      "evidence_files": [],
+      "key_metrics": {
+        "error_pct": 8.970783971777099
+      },
+      "status": "PASS",
+      "load_fraction": null
+    },
+    {
+      "case_name": "BEAM2 Euler 挫屈",
+      "name": "BEAM2 Euler 挫屈",
+      "category": "buckling",
+      "analysis_type": "buckling",
+      "trust_level": "validated",
+      "benchmark_status": "pass",
+      "status_reason": "benchmark passed",
+      "report_version": "2026-03-18-energy-fix-v2",
+      "report_path": null,
+      "evidence_files": [],
+      "key_metrics": {
+        "error_pct": 3.543601552980418
+      },
+      "status": "PASS",
+      "load_fraction": null
+    },
+    {
+      "case_name": "TRI3 連續體挫屈",
+      "name": "TRI3 連續體挫屈",
+      "category": "buckling",
+      "analysis_type": "buckling",
+      "trust_level": "validated",
+      "benchmark_status": "pass",
+      "status_reason": "benchmark passed",
+      "report_version": "2026-03-18-energy-fix-v2",
+      "report_path": null,
+      "evidence_files": [],
+      "key_metrics": {
+        "error_pct": 41.64677116940186
+      },
+      "status": "PASS",
+      "load_fraction": null
+    },
+    {
+      "case_name": "Dynamic SDOF",
+      "name": "Dynamic SDOF",
+      "category": "dynamic",
+      "analysis_type": "dynamic",
+      "trust_level": "validated",
+      "benchmark_status": "pass",
+      "status_reason": "benchmark passed",
+      "report_version": "2026-03-18-energy-fix-v2",
+      "report_path": null,
+      "evidence_files": [],
+      "key_metrics": {},
+      "status": "PASS",
+      "load_fraction": null
+    },
+    {
+      "case_name": "Dynamic 自由振動",
+      "name": "Dynamic 自由振動",
+      "category": "dynamic",
+      "analysis_type": "dynamic",
+      "trust_level": "validated",
+      "benchmark_status": "pass",
+      "status_reason": "benchmark passed",
+      "report_version": "2026-03-18-energy-fix-v2",
+      "report_path": null,
+      "evidence_files": [],
+      "key_metrics": {},
+      "status": "PASS",
+      "load_fraction": null
+    },
+    {
+      "case_name": "Plastic 單軸拉伸",
+      "name": "Plastic 單軸拉伸",
+      "category": "plastic",
+      "analysis_type": "plastic",
+      "trust_level": "validated",
+      "benchmark_status": "pass",
+      "status_reason": "benchmark passed",
+      "report_version": "2026-03-18-energy-fix-v2",
+      "report_path": null,
+      "evidence_files": [],
+      "key_metrics": {},
+      "status": "PASS",
+      "load_fraction": null
+    },
+    {
+      "case_name": "Contact 剛體平面",
+      "name": "Contact 剛體平面",
+      "category": "contact",
+      "analysis_type": "contact",
+      "trust_level": "validated",
+      "benchmark_status": "pass",
+      "status_reason": "benchmark passed",
+      "report_version": "2026-03-18-energy-fix-v2",
+      "report_path": null,
+      "evidence_files": [],
+      "key_metrics": {},
+      "status": "PASS",
+      "load_fraction": null
+    },
+    {
+      "case_name": "Contact Block on Rigid",
+      "name": "Contact Block on Rigid",
+      "category": "contact",
+      "analysis_type": "contact",
+      "trust_level": "validated",
+      "benchmark_status": "pass",
+      "status_reason": "benchmark passed",
+      "report_version": "2026-03-18-energy-fix-v2",
+      "report_path": null,
+      "evidence_files": [],
+      "key_metrics": {},
+      "status": "PASS",
+      "load_fraction": null
+    },
+    {
+      "case_name": "Dynamic 強迫振動",
+      "name": "Dynamic 強迫振動",
+      "category": "dynamic",
+      "analysis_type": "dynamic",
+      "trust_level": "validated",
+      "benchmark_status": "pass",
+      "status_reason": "benchmark passed",
+      "report_version": "2026-03-18-energy-fix-v2",
+      "report_path": null,
+      "evidence_files": [],
+      "key_metrics": {
+        "error_pct": 0.8491569720631358
+      },
+      "status": "PASS",
+      "load_fraction": null
+    },
+    {
+      "case_name": "Dynamic 時間步收斂",
+      "name": "Dynamic 時間步收斂",
+      "category": "dynamic",
+      "analysis_type": "dynamic",
+      "trust_level": "validated",
+      "benchmark_status": "pass",
+      "status_reason": "benchmark passed",
+      "report_version": "2026-03-18-energy-fix-v2",
+      "report_path": null,
+      "evidence_files": [],
+      "key_metrics": {},
+      "status": "PASS",
+      "load_fraction": null
+    },
+    {
+      "case_name": "Benchmark Matrix",
+      "name": "Benchmark Matrix",
+      "category": "static",
+      "analysis_type": "static",
+      "trust_level": "validated",
+      "benchmark_status": "pass",
+      "status_reason": "benchmark passed",
+      "report_version": "2026-03-18-energy-fix-v2",
+      "report_path": null,
+      "evidence_files": [],
+      "key_metrics": {},
+      "status": "PASS",
+      "load_fraction": null
+    },
+    {
+      "case_name": "Large Deflection Cantilever (elastic benchmark)",
+      "name": "Large Deflection Cantilever (elastic benchmark)",
+      "category": "nonlinear",
+      "analysis_type": "nonlinear",
+      "trust_level": "validated",
+      "benchmark_status": "pass",
+      "status_reason": "benchmark passed",
+      "report_version": "2026-03-18-energy-fix-v2",
+      "report_path": null,
+      "evidence_files": [],
+      "key_metrics": {
+        "load_fraction": 0.01,
+        "max_von_mises_mpa": 99.95056720816348
+      },
+      "status": "PASS",
+      "load_fraction": 0.01
+    }
+  ],
+  "demos": [
+    {
+      "case_name": "Large Deflection Cantilever (large-rotation demo)",
+      "name": "Large Deflection Cantilever (large-rotation demo)",
+      "category": "nonlinear",
+      "analysis_type": "nonlinear",
+      "trust_level": "demo_only",
+      "benchmark_status": "warn",
+      "status_reason": "demo: stress exceeds elastic range, large rotation display only",
+      "report_version": "2026-03-18-energy-fix-v2",
+      "report_path": null,
+      "evidence_files": [],
+      "key_metrics": {
+        "load_fraction": 1.0,
+        "max_von_mises_mpa": 8187.149849674959
+      },
+      "status": "WARN",
+      "load_fraction": 1.0
+    }
+  ],
+  "open_failures": [],
+  "validated_count": 13,
+  "demo_count": 1,
+  "prototype_count": 0,
+  "failed_count": 0
+}

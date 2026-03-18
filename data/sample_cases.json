@@ -1,0 +1,48 @@
+{
+  "beam_cantilever_example": {
+    "description": "懸臂樑末端集中荷重範例",
+    "module": "beam",
+    "beam_type": "cantilever_end_load",
+    "length_mm": 500,
+    "force_n": 1000,
+    "material": "steel",
+    "section_type": "rectangular",
+    "width_mm": 30,
+    "height_mm": 50
+  },
+  "beam_simply_supported_example": {
+    "description": "簡支樑中央集中荷重範例",
+    "module": "beam",
+    "beam_type": "simply_supported_center_load",
+    "length_mm": 800,
+    "force_n": 2000,
+    "material": "aluminum",
+    "section_type": "circular",
+    "diameter_mm": 40
+  },
+  "shaft_example": {
+    "description": "實心圓軸扭轉分析範例",
+    "module": "shaft",
+    "length_mm": 300,
+    "torque_nm": 150,
+    "diameter_mm": 25,
+    "material": "steel"
+  },
+  "spring_example": {
+    "description": "壓縮彈簧分析範例",
+    "module": "spring",
+    "wire_diameter_mm": 3,
+    "coil_diameter_mm": 25,
+    "active_coils": 8,
+    "force_n": 100,
+    "material": "steel"
+  },
+  "bolt_example": {
+    "description": "螺栓受力分析範例",
+    "module": "bolt",
+    "diameter_mm": 10,
+    "force_n": 5000,
+    "material": "steel",
+    "load_type": "tensile"
+  }
+}

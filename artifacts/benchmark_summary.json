@@ -1,0 +1,158 @@
+{
+  "timestamp": "2026-03-18T14:08:01.609526",
+  "runtime_env": {
+    "python_version": "3.14.3",
+    "platform": "Windows",
+    "platform_release": "11",
+    "machine": "AMD64",
+    "cpu_count": 12,
+    "memory_total_gb": 31.82,
+    "memory_available_gb": 16.69,
+    "numpy_version": "2.4.2",
+    "scipy_version": "1.17.1",
+    "numba_version": "0.64.0",
+    "numba_enabled": true
+  },
+  "benchmarks": [
+    {
+      "name": "Patch TRI3+QUAD4",
+      "category": "static",
+      "module": "validation.patch_test",
+      "status": "pass",
+      "passed": true,
+      "is_demo": false,
+      "error_pct": 0.0,
+      "theory_ref": "L2<1e-10"
+    },
+    {
+      "name": "懸臂樑端載",
+      "category": "static",
+      "module": "validation.cantilever_beam",
+      "status": "pass",
+      "passed": true,
+      "is_demo": false,
+      "error_pct": 8.970783971777099,
+      "theory_ref": "Euler-Bernoulli"
+    },
+    {
+      "name": "BEAM2 Euler 挫屈",
+      "category": "buckling",
+      "module": "validation.buckling_beam2",
+      "status": "pass",
+      "passed": true,
+      "is_demo": false,
+      "error_pct": 3.543601552980418,
+      "theory_ref": "P_cr=π²EI/(KL)²"
+    },
+    {
+      "name": "TRI3 連續體挫屈",
+      "category": "buckling",
+      "module": "validation.buckling_column",
+      "status": "pass",
+      "passed": true,
+      "is_demo": false,
+      "error_pct": 41.64677116940186,
+      "theory_ref": "2D Kg 流程"
+    },
+    {
+      "name": "Dynamic SDOF",
+      "category": "dynamic",
+      "module": "validation.dynamic_sdof",
+      "status": "pass",
+      "passed": true,
+      "is_demo": false,
+      "error_pct": null,
+      "theory_ref": "Newmark vs 解析解"
+    },
+    {
+      "name": "Dynamic 自由振動",
+      "category": "dynamic",
+      "module": "validation.dynamic_free_vibration",
+      "status": "pass",
+      "passed": true,
+      "is_demo": false,
+      "error_pct": null,
+      "theory_ref": "無阻尼/阻尼"
+    },
+    {
+      "name": "Plastic 單軸拉伸",
+      "category": "plastic",
+      "module": "validation.plastic_tension_test",
+      "status": "pass",
+      "passed": true,
+      "is_demo": false,
+      "error_pct": null,
+      "theory_ref": "von Mises 降伏"
+    },
+    {
+      "name": "Contact 剛體平面",
+      "category": "contact",
+      "module": "validation.contact_test",
+      "status": "pass",
+      "passed": true,
+      "is_demo": false,
+      "error_pct": null,
+      "theory_ref": "穿透控制"
+    },
+    {
+      "name": "Contact Block on Rigid",
+      "category": "contact",
+      "module": "validation.contact_block_on_rigid",
+      "status": "pass",
+      "passed": true,
+      "is_demo": false,
+      "error_pct": null,
+      "theory_ref": "穿透/力平衡"
+    },
+    {
+      "name": "Dynamic 強迫振動",
+      "category": "dynamic",
+      "module": "validation.dynamic_forced_response",
+      "status": "pass",
+      "passed": true,
+      "is_demo": false,
+      "error_pct": 0.8491569720631358,
+      "theory_ref": "穩態振幅"
+    },
+    {
+      "name": "Dynamic 時間步收斂",
+      "category": "dynamic",
+      "module": "validation.dynamic_timestep_study",
+      "status": "pass",
+      "passed": true,
+      "is_demo": false,
+      "error_pct": null,
+      "theory_ref": "dt 減半誤差降"
+    },
+    {
+      "name": "Benchmark Matrix",
+      "category": "static",
+      "module": "validation.benchmark_matrix",
+      "status": "pass",
+      "passed": true,
+      "is_demo": false,
+      "error_pct": null,
+      "theory_ref": "綜合矩陣"
+    },
+    {
+      "name": "Large Deflection Cantilever (elastic benchmark)",
+      "category": "nonlinear",
+      "module": "validation.large_deformation",
+      "status": "pass",
+      "passed": true,
+      "is_demo": false,
+      "error_pct": null,
+      "theory_ref": "stress+energy+convergence"
+    },
+    {
+      "name": "Large Deflection Cantilever (large-rotation demo)",
+      "category": "nonlinear",
+      "module": "validation.large_deformation",
+      "status": "warn",
+      "passed": false,
+      "is_demo": true,
+      "error_pct": null,
+      "theory_ref": "geometric stiffening demo"
+    }
+  ]
+}

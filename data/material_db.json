@@ -1,0 +1,51 @@
+{
+  "steel": {
+    "name": "碳鋼 (Carbon Steel)",
+    "youngs_modulus_pa": 200e9,
+    "yield_strength_pa": 250e6,
+    "shear_modulus_pa": 79e9,
+    "density_kg_m3": 7850
+  },
+  "stainless_steel": {
+    "name": "不鏽鋼 (Stainless Steel 304)",
+    "youngs_modulus_pa": 193e9,
+    "yield_strength_pa": 215e6,
+    "shear_modulus_pa": 77e9,
+    "density_kg_m3": 7900
+  },
+  "aluminum": {
+    "name": "鋁合金 (Aluminum 6061-T6)",
+    "youngs_modulus_pa": 69e9,
+    "yield_strength_pa": 276e6,
+    "shear_modulus_pa": 26e9,
+    "density_kg_m3": 2700
+  },
+  "copper": {
+    "name": "銅 (Copper C11000)",
+    "youngs_modulus_pa": 117e9,
+    "yield_strength_pa": 69e6,
+    "shear_modulus_pa": 44e9,
+    "density_kg_m3": 8960
+  },
+  "brass": {
+    "name": "黃銅 (Brass C36000)",
+    "youngs_modulus_pa": 97e9,
+    "yield_strength_pa": 124e6,
+    "shear_modulus_pa": 37e9,
+    "density_kg_m3": 8500
+  },
+  "titanium": {
+    "name": "鈦合金 (Ti-6Al-4V)",
+    "youngs_modulus_pa": 114e9,
+    "yield_strength_pa": 880e6,
+    "shear_modulus_pa": 44e9,
+    "density_kg_m3": 4430
+  },
+  "cast_iron": {
+    "name": "鑄鐵 (Gray Cast Iron)",
+    "youngs_modulus_pa": 100e9,
+    "yield_strength_pa": 130e6,
+    "shear_modulus_pa": 41e9,
+    "density_kg_m3": 7200
+  }
+}
